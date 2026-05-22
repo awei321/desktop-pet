@@ -11,6 +11,7 @@ import random
 import sys
 if getattr(sys, 'frozen', False):
     PET_DIR = sys._MEIPASS
+    
 else:
     PET_DIR = os.path.dirname(os.path.abspath(__file__))
 FRAMES_DIR = os.path.join(PET_DIR, "frames")
